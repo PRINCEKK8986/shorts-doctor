@@ -1,0 +1,11 @@
+1
+00:00:00,200 --> 00:00:02,200
+240 km/h se 0, sirf 2 second?
+
+2
+00:00:02,400 --> 00:00:05,000
+Ye hai carrier ka arrestor wire.
+
+3
+00:00:05,200 --> 00:00:08,000
+35mm ka wire, 23 tonne ka jet.
